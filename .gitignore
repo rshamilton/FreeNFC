@@ -1,0 +1,8 @@
+# Local Xcode build output
+build/
+
+# Simulator screenshots
+Screenshots/
+
+# Claude desktop app local config (preview server for Docs/)
+.claude/
