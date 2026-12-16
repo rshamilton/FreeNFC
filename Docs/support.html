@@ -3,105 +3,13 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Support — NFC Forge</title>
-  <meta name="description" content="Scanning tips, answers to common questions, and how to get help with NFC Forge.">
-  <meta name="color-scheme" content="light dark">
-  <meta name="theme-color" content="#f9f9f9" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#161618" media="(prefers-color-scheme: dark)">
-  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
-  <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon-64.png">
-  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-  <link rel="stylesheet" href="style.css">
+  <title>NFC Forge has moved</title>
+  <meta name="robots" content="noindex">
+  <link rel="canonical" href="https://rshamilton.github.io/nfcforge/support.html">
+  <meta http-equiv="refresh" content="0; url=https://rshamilton.github.io/nfcforge/support.html">
+  <script>location.replace("https://rshamilton.github.io/nfcforge/support.html" + location.search + location.hash);</script>
 </head>
 <body>
-
-  <header class="bar">
-    <div class="page">
-      <a href="./" class="bar-title"><img src="assets/favicon-64.png" alt="" width="28" height="28"><span>NFC Forge</span></a>
-      <ul class="bar-links">
-        <li><a href="support.html" aria-current="page">Support</a></li>
-        <li><a href="privacy.html">Privacy</a></li>
-        <li><a href="https://github.com/rshamilton/FreeNFC">GitHub</a></li>
-      </ul>
-    </div>
-  </header>
-
-  <main class="page">
-    <h1 class="large-title">Support</h1>
-
-    <section class="section">
-      <h2 class="section-header">Scanning Tips</h2>
-      <ul class="group has-icons">
-        <li><div class="row">
-          <svg class="row-icon c-blue" aria-hidden="true"><use href="icons.svg#phone-top"/></svg>
-          <span class="row-text"><span class="row-title">Use the top edge</span><span class="row-detail">The iPhone's NFC antenna runs along the top of the back. Rest that edge directly on the tag.</span></span>
-        </div></li>
-        <li><div class="row">
-          <svg class="row-icon c-green" aria-hidden="true"><use href="icons.svg#timer"/></svg>
-          <span class="row-text"><span class="row-title">Hold still</span><span class="row-detail">Keep the phone in place for a second or two. A full memory dump sends dozens of commands in a row.</span></span>
-        </div></li>
-      </ul>
-    </section>
-
-    <section class="section">
-      <h2 class="section-header">Questions</h2>
-      <ul class="group">
-        <li><details>
-          <summary><span class="row-text">Why can't I copy my transit card, credit card or office badge?</span><svg class="chevron" aria-hidden="true"><use href="icons.svg#chevron"/></svg></summary>
-          <div class="answer"><p>Payment cards, transit cards (Clipper, Suica, Oyster) and most access badges are protected by hardware encryption, such as MIFARE Classic Crypto1 or a secure EMV chip. iOS doesn't give apps access to those protected sectors, so they can't be read or copied.</p></div>
-        </details></li>
-        <li><details>
-          <summary><span class="row-text">Which blank tags should I buy?</span><svg class="chevron" aria-hidden="true"><use href="icons.svg#chevron"/></svg></summary>
-          <div class="answer"><p>NTAG215 (504 bytes of user memory) or NTAG213 (144 bytes) stickers and cards. They work with iPhone, Android, Amiibo and every feature in NFC Forge.</p></div>
-        </details></li>
-        <li><details>
-          <summary><span class="row-text">How do I use the Computer Reader?</span><svg class="chevron" aria-hidden="true"><use href="icons.svg#chevron"/></svg></summary>
-          <div class="answer"><ol>
-            <li>Put your iPhone and computer on the same Wi-Fi network.</li>
-            <li>In the app, open Tools → iPhone as Computer Reader and turn the server on.</li>
-            <li>On your computer, scan the QR code or type the address shown (for example <code>http://192.168.1.50:8080</code>) into a browser.</li>
-            <li>Click "Read a tag" in the browser and hold a tag to your phone.</li>
-          </ol></div>
-        </details></li>
-        <li><details>
-          <summary><span class="row-text">How does password recovery work?</span><svg class="chevron" aria-hidden="true"><use href="icons.svg#chevron"/></svg></summary>
-          <div class="answer"><p>Open Tools → Password Protection → Recover. The app tries common factory keys (<code>FF FF FF FF</code> and <code>00 00 00 00</code>) and any candidates you add. If one works, it resets the tag's AUTH0 page so the tag is unlocked again.</p></div>
-        </details></li>
-        <li><details>
-          <summary><span class="row-text">How do I write a Wi-Fi or contact tag?</span><svg class="chevron" aria-hidden="true"><use href="icons.svg#chevron"/></svg></summary>
-          <div class="answer"><p>In the Write tab, choose Contact Card or Wi-Fi Network, fill in the fields and tap Add Record. Then tap Write to Tag and hold a blank tag to the top of your iPhone.</p></div>
-        </details></li>
-      </ul>
-    </section>
-
-    <section class="section">
-      <h2 class="section-header">Get Help</h2>
-      <ul class="group has-icons">
-        <li><a class="row" href="https://github.com/rshamilton/FreeNFC/issues/new/choose">
-          <svg class="row-icon c-red" aria-hidden="true"><use href="icons.svg#bug"/></svg>
-          <span class="row-text"><span class="row-title">Report a Bug / Request a Feature</span></span>
-          <svg class="chevron" aria-hidden="true"><use href="icons.svg#chevron"/></svg>
-        </a></li>
-        <li><a class="row" href="mailto:freenfc@googlegroups.com?subject=NFC%20Forge%20Support">
-          <svg class="row-icon c-blue" aria-hidden="true"><use href="icons.svg#envelope"/></svg>
-          <span class="row-text"><span class="row-title">Send Feedback</span><span class="row-detail">freenfc@googlegroups.com</span></span>
-          <svg class="chevron" aria-hidden="true"><use href="icons.svg#chevron"/></svg>
-        </a></li>
-      </ul>
-      <p class="section-footer">Bug reports and feature requests are tracked as GitHub issues.</p>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <nav>
-      <a href="support.html">Support</a>
-      <a href="privacy.html">Privacy Policy</a>
-      <a href="terms.html">Terms</a>
-      <a href="https://github.com/rshamilton/FreeNFC">GitHub</a>
-    </nav>
-    <p>NFC Forge · Open Source</p>
-    <p>© 2026 Ryan Hamilton · MIT License</p>
-  </footer>
-
+  <p>NFC Forge has moved to <a href="https://rshamilton.github.io/nfcforge/support.html">https://rshamilton.github.io/nfcforge/support.html</a>.</p>
 </body>
 </html>
